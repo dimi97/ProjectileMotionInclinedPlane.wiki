@@ -1,4 +1,4 @@
-Welcome to the Projectile Motion wiki!
+# Welcome to the Projectile Motion wiki!
 
 
 ![myProjectile](https://user-images.githubusercontent.com/38851216/58639574-de569b80-82ff-11e9-8c16-b55502f14e50.gif)
